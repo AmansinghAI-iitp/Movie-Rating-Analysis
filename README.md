@@ -1,4 +1,4 @@
-# 🎬 Movie Rating Analysis (1997–1998)
+# 🎬 Movie Rating Analysis (1997–1998 )
 
 An end-to-end data analytics project transforming raw user rating logs into an interactive **Power BI** dashboard. Using **Python** (`Pandas`) for data cleaning and normalization, this project models **99,684 ratings** across **1,663 movies** and **943 users** (Sep 1997 – Apr 1998) into a clean star schema.
 
