@@ -48,6 +48,6 @@ An end-to-end data analytics project transforming raw user rating logs into an i
 
 ## 👤 Author
 **Aman Singh**  
-*B.S. in Computer Science & Data Analytics — IIT Patna (CGPA: 9.74 / 10.0)*  
+*B.S. in Computer Science & Data Analytics — IIT Patna *  
 *Microsoft Certified: DP-600 | PL-300*  
 [![GitHub](https://img.shields.io/badge/GitHub-AmansinghAI--iitp-181717?style=flat&logo=github)](https://github.com/AmansinghAI-iitp)
